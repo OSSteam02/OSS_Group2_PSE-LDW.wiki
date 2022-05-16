@@ -39,4 +39,18 @@
     해당 디렉토리에 temperature.txt 파일이 존재하는지 확인하고 가져온다.
 <img width="502" alt="image" src="https://user-images.githubusercontent.com/100828618/168545012-cd2ca932-d4e2-4571-acc9-0d0e59c6535b.png">
 
-### 7. 
+### 7. Search_Name
+    이름을 검색하여 해당 이름으로 기록된 정보를 모두 출력한다.
+<img width="431" alt="image" src="https://user-images.githubusercontent.com/100828618/168588799-415ce53e-899f-43a9-82f4-0813c9c018a0.png">
+
+### 8. Search_Date
+   날짜를 검색하여 해당 날짜로 기록된 정보를 모두 출력한다.
+<img width="431" alt="image" src="https://user-images.githubusercontent.com/100828618/168589044-0da97349-c5c7-45b5-9ee5-4c867b675a26.png">
+
+### 9. Search_temp
+   특정 온도를 입력하여 그 체온보다 높은 기록들을 모두 출력한다.
+<img width="461" alt="image" src="https://user-images.githubusercontent.com/100828618/168589168-7cf88897-a25b-4e1d-994d-a41cd4b4c45a.png">
+
+### 10. Search_Penalty
+   사람 이름을 검색하면 지난 3일간 그 사람의 벌점 누적 점수를 확인할 수 있다.
+
